@@ -1,0 +1,84 @@
+{
+  "menu": [
+    {
+      "id": "m1",
+      "name": "Masala Dosa",
+      "category": "Breakfast",
+      "price": 45,
+      "available": true,
+      "description": "Crispy dosa with potato masala"
+    },
+    {
+      "id": "m2",
+      "name": "Idli (2 pcs)",
+      "category": "Breakfast",
+      "price": 30,
+      "available": true,
+      "description": "Soft idlis with chutney and sambar"
+    },
+    {
+      "id": "m3",
+      "name": "Veg Fried Rice",
+      "category": "Lunch",
+      "price": 75,
+      "available": true,
+      "description": "Fresh vegetable fried rice"
+    },
+    {
+      "id": "m4",
+      "name": "Paneer Roll",
+      "category": "Snacks",
+      "price": 60,
+      "available": true,
+      "description": "Paneer filling wrapped in a soft roll"
+    },
+    {
+      "id": "m5",
+      "name": "Lemon Juice",
+      "category": "Drinks",
+      "price": 25,
+      "available": true,
+      "description": "Fresh lemon drink"
+    }
+  ],
+  "orders": [
+    {
+      "id": "CF1001",
+      "customer": "Aarav",
+      "phone": "9876543210",
+      "items": [
+        {
+          "menuId": "m1",
+          "name": "Masala Dosa",
+          "price": 45,
+          "quantity": 1
+        }
+      ],
+      "total": 45,
+      "status": "Preparing",
+      "createdAt": "2026-12-08T09:20:00.000Z"
+    },
+    {
+      "id": "CF1002",
+      "customer": "Diya",
+      "phone": "9876501234",
+      "items": [
+        {
+          "menuId": "m3",
+          "name": "Veg Fried Rice",
+          "price": 75,
+          "quantity": 1
+        },
+        {
+          "menuId": "m5",
+          "name": "Lemon Juice",
+          "price": 25,
+          "quantity": 1
+        }
+      ],
+      "total": 100,
+      "status": "Ready",
+      "createdAt": "2026-12-08T09:25:00.000Z"
+    }
+  ]
+}
